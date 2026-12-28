@@ -1,13 +1,5 @@
 # 死ぬまでバンド活動を続けていくために
 
-- 2022.12.03
-  - 情報を少しアップデート
-- 2022.6.11
-  - 読みやすさを意識した再構築
-  - [MarkdownのLinting](https://github.com/markdownlint/markdownlint/blob/master/docs/RULES.md)を遵守
-- 2021.10.3
-  - 公開
-
 ## はじめに
 
 わたしたちはもう間もなく40歳になるバンドマン的なおっさんの集まりです。  
