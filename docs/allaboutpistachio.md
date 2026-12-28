@@ -221,7 +221,7 @@ kyonはそのまま出勤する。
 ライブ活動を徐々に再開するが、これまでの渋谷での活動ではなく、横浜や相模原など神奈川にフィールドを変更。現場でデモMDを配りはじめる。
 
 このタイミングでSUPPLEの唯一無二であるビートに惹かれ、tajima hal、[ILLSUGI](https://twitter.com/ill_sugiee)、%C、basho、Antzなどが集まってくる。SUPPLEのビートがあってのCBSだった。  
-しかしここでSUPPLEが測量の資格取得に本腰を入れるため山口へ帰郷。とりあえずライブは友人のワダがバックDJをすることに。  
+ライブは友人のワダがバックDJをすることに。  
 
 ### 2012年
 
@@ -238,6 +238,7 @@ bandcampにて[裏CBS(2009-2011)](https://cbsmusic.bandcamp.com/album/cbs-2009-2
 ### 2014年
 
 bashoが正式加入。bandcampにて[TOWN](https://cbsmusic.bandcamp.com/album/town)リリース。  
+SUPPLEが測量の資格取得に本腰を入れるため山口へ帰郷。  
 
 ### 2015年
 
